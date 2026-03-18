@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Simrose Resort & Spa — Complete Platform
 
 ## ⚠️ FIRST: Add Supabase API Key
@@ -42,3 +43,6 @@ Run D:\simrosedemo\admin\supabase\migrations\001_multi_property_schema.sql
 in Supabase SQL Editor:
   https://supabase.com/dashboard/project/uzssdsetrerstgeovtzg/sql/new
 
+=======
+# SimroseDemo
+>>>>>>> eab510b535fec9ee384ddc0199e17a44ddab6893
